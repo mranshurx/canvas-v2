@@ -1,0 +1,86 @@
+{
+  "name": "CANVAS SENIOR SECONDARY SCHOOL, Jorhat",
+  "short": "Canvas",
+  "branch": "Tarajan, Jorhat Campus",
+  "titleSuffix": "| Admissions Open",
+  "metaDescription": "Welcome to Canvas Senior Secondary School in Tarajan, Jorhat. Offering top-tier Arts, Science, and Commerce education with expert faculty and modern infrastructure.",
+  "keywords": "Canvas Senior Secondary School Jorhat, Canvas School Tarajan, best college in Jorhat, Science Arts Commerce admission Assam",
+  "logo": "logo.jpg",
+  "picture": "college.png",
+  "video": "canvas-vid.mp4",
+  "headline": "Where ambition meets",
+  "headlineAccent": "excellence",
+  "tagline": "A higher secondary campus built on rigorous academics, close mentorship and the quiet confidence that comes from being genuinely well taught.",
+  "strip": "Admissions Open — Higher Secondary 1st Year, Science / Arts / Commerce",
+  "description": "Located in Tarajan, Jorhat, Canvas Senior Secondary School is dedicated to nurturing academic excellence, fostering critical thinking, and shaping well-rounded leaders of tomorrow. Situated in the cultural heartland of Assam, Canvas Senior Secondary School provides a supportive, modern, and engaging educational environment where every student is empowered to discover their potential and achieve their dreams.",
+  "address": "Phukan-Ali, Tarajan, Jorhat, Assam, 785001",
+  "email": "info@canvasschool.edu",
+  "phone": "+91 7896369932 / +91 8761906305",
+  "hours": "Mon – Sat, 9:00 – 15:30 IST",
+  "credit": "Designed & developed by TEAM 3IDIOTS · Crafted by CYBER_ANXHU",
+  "copyright": "Copyright © 2026 All rights reserved.",
+  "admissionNote": "Admissions are currently open for Higher Secondary 1st Year (Arts, Science and Commerce) for the upcoming academic session.",
+  "formspree": "https://formspree.io/f/mnpajklk",
+  "documents": [
+    "HSLC / Class 10 Admit Card & Marksheet (self-attested copy)",
+    "Pass Certificate & Migration Certificate (if applicable)",
+    "Caste Certificate (if applicable)",
+    "Recent passport size photographs (3 copies)"
+  ],
+  "stats": [
+    { "value": "3", "label": "Academic streams" },
+    { "value": "15+", "label": "Faculty & staff" },
+    { "value": "100%", "label": "Board-aligned syllabus" }
+  ],
+  "streams": [
+    {
+      "title": "Science Stream",
+      "text": "Our Science curriculum emphasises conceptual clarity, practical application and analytical thinking. Guided by experienced faculty, students are prepared for both board examinations and competitive entrance tests in engineering, medicine, research and technology.",
+      "subjects": "Physics, Chemistry, Mathematics, Biology, Computer Science / IP"
+    },
+    {
+      "title": "Commerce Stream",
+      "text": "Designed for future entrepreneurs, managers and financial experts, our Commerce programme equips students with strong analytical skills in accounting, business dynamics and economics.",
+      "subjects": "Accountancy, Business Studies, Economics, Finance, Mathematics"
+    },
+    {
+      "title": "Arts (Humanities) Stream",
+      "text": "Our Arts programme encourages creative expression, critical analysis and a deep understanding of human society and culture — an ideal launchpad for careers in civil services, law, journalism, literature and the social sciences.",
+      "subjects": "Political Science, History, Economics, Sociology, Geography, Advanced Languages, Logic & Philosophy"
+    }
+  ],
+  "features": [
+    { "icon": "👨‍🏫", "title": "Experienced, caring faculty", "text": "Dedicated educators committed to individual student attention and mentorship." },
+    { "icon": "🏫", "title": "Modern infrastructure", "text": "Well-equipped classrooms, science and computer laboratories, and a rich library resource centre." },
+    { "icon": "🎨", "title": "Holistic development", "text": "A balanced focus on academic rigour, sports, cultural activities and personal growth." },
+    { "icon": "🚀", "title": "Career & guidance support", "text": "Continuous guidance for higher education choices and career planning." }
+  ],
+  "teachers": [
+    { "name": "RAJIB LOCHAN SAIKIA", "subject": "DIRECTOR (CHEMISTRY)", "photo": "image.png" },
+    { "name": "RITURAJ KALITA", "subject": "DIRECTOR (PHYSICS)", "photo": "rituraj.png" },
+    { "name": "CHINMOYEE MAHANTA", "subject": "PRINCIPAL", "photo": "chin.jpg" },
+    { "name": "SANJIB BASFOR", "subject": "MATHEMATICS", "photo": "sanjib.jpg" },
+    { "name": "BARSHA KALITA", "subject": "COMPUTER", "photo": "barsha.jpg" },
+    { "name": "DIBYAJYOTI BORA", "subject": "ENGLISH", "photo": "dibya.jpg" },
+    { "name": "KONGONA SAIKIA", "subject": "ENGLISH", "photo": "kongona.jpg" },
+    { "name": "DIKSHITA PARASAR", "subject": "POLITICAL SCIENCE", "photo": "dikshita.jpg" },
+    { "name": "DIPANJALI SAIKIA", "subject": "ASSAMESE", "photo": "dipanjali.jpg" },
+    { "name": "PRIYANKA SARMAH", "subject": "BIOLOGY", "photo": "priyanka.jpg" },
+    { "name": "MALOBIKA BORA", "subject": "EDUCATION", "photo": "malobika.jpg" },
+    { "name": "MAMPI BORDOLOI DUTTA", "subject": "EDUCATION AND BIHU", "photo": "mampi.jpg" },
+    { "name": "SUSMITA KUMARI", "subject": "BIOLOGY", "photo": "susmrita.jpg" },
+    { "name": "KARISHMITA DAS", "subject": "SOCIOLOGY", "photo": "karishmita.jpg" },
+    { "name": "BOROSHA RANI BORKOTOKY", "subject": "OFFICE INCHARGE", "photo": "borosha.jpg" },
+    { "name": "SANJUKTA", "subject": "FACULTY", "photo": "sanjukta.jpg" }
+  ],
+  "gallery": ["12.png"],
+  "notifications": [
+    { "id": "welcome-1", "title": "Welcome", "message": "Welcome to Canvas Senior Secondary School.", "icon": "📢", "time": "New" },
+    { "id": "exam-1", "title": "Website successfully updated", "message": "All glitches and bugs are fixed and the site is on v.3.0. Report any issue on 9181259383.", "icon": "☑", "time": "08:09 pm" }
+  ],
+  "resources": [
+    { "grade": "Class 11", "links": [] },
+    { "grade": "Class 12", "links": [] }
+  ],
+  "updated": "2026-12-11T00:00:00.000Z"
+}
