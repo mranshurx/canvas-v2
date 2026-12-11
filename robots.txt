@@ -1,6 +1,7 @@
-# Allow all search engines (Google, Bing, etc.) to crawl the full site
+# Allow all search engines to crawl the public site
 User-agent: *
 Allow: /
+Disallow: /cvs
+Disallow: /cvs/
 
-# Direct search engine crawlers to your sitemap
 Sitemap: https://canvas-v2.onrender.com/sitemap.xml
